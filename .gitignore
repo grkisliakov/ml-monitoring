@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Локальные артефакты (воспроизводимы скриптами из src/)
+data/
+models/
+*.cbm
+*.parquet
+
+# OpenML cache
+~/scikit_learn_data/
+
+# Локальные рабочие файлы (не в git)
+PLAN.md
+*.local.md
+
+# Секреты / локальное окружение
+.env
+catboost_info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
