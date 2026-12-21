@@ -1,0 +1,7 @@
+route:
+  receiver: web-ui
+
+receivers:
+  # Без внешних интеграций: алерты наблюдаются в UI Alertmanager (:9093)
+  # и на странице /alerts в Prometheus (:9090/alerts).
+  - name: web-ui

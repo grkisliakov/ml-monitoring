@@ -1,0 +1,33 @@
+groups:
+  - name: model-monitoring
+    rules:
+      - alert: LowF1
+        # Rolling за 3 батча: F1 одного батча (~488 строк) слишком шумный.
+        expr: model_f1_rolling3 < model_alert_f1_threshold
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Rolling F1 упал ниже порога"
+          description: "rolling3={{ $value }} ниже порога (см. model_alert_f1_threshold), текущий батч виден в batch_index"
+
+      - alert: DriftDetected
+        expr: age_shift_years >= 2
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Детектирован дрифт потока"
+          description: "Сдвиг age в текущем батче: {{ $value }} года (Evidently: age и target в пулах)"
+
+      - alert: FairnessBreach
+        # Порог 0.20, а не 0.10: на чистых батчах rolling-EOD шумовой пол ~0.11
+        # (малые positives-подгруппы), на дрифте значения устойчиво выше 0.20.
+        # DPD не в алерте: он ~0.17 уже на чистом потоке из-за базовых ставок.
+        expr: fairness_eod_rolling3 > fairness_eod_alert_threshold
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Нарушение fairness по sex (EOD)"
+          description: "rolling3 EOD={{ $value }} выше порога 0.20; DPD наблюдаем на дашборде"

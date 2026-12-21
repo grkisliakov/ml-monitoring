@@ -1,0 +1,98 @@
+{
+  "title": "Adult Census Streaming Monitoring",
+  "uid": "adult-streaming-monitoring",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "time": { "from": "now-15m", "to": "now" },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "F1 (positive): rolling3 vs batch vs baseline/threshold",
+      "description": "Exporter циклически проходит 20 батчей (200 c). Алерт LowF1 — по rolling3 ниже порога.",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 0, "y": 0, "w": 12, "h": 8 },
+      "fieldConfig": { "defaults": { "unit": "short", "min": 0, "max": 1 }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "model_f1_rolling3", "legendFormat": "rolling3" },
+        { "refId": "B", "expr": "model_f1_score", "legendFormat": "batch" },
+        { "refId": "C", "expr": "model_f1_baseline", "legendFormat": "baseline" },
+        { "refId": "D", "expr": "model_alert_f1_threshold", "legendFormat": "alert threshold" }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Stream position: batch index and drift strength",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 12, "y": 0, "w": 12, "h": 8 },
+      "fieldConfig": { "defaults": { "unit": "short" }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "batch_index", "legendFormat": "batch" },
+        { "refId": "B", "expr": "drift_strength", "legendFormat": "strength" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Age: mean and shift by batch",
+      "description": "Алерт DriftDetected: age_shift_years >= 2.",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 0, "y": 8, "w": 8, "h": 7 },
+      "fieldConfig": { "defaults": { "unit": "none" }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "age_mean", "legendFormat": "age mean" },
+        { "refId": "B", "expr": "age_shift_years", "legendFormat": "age shift" }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Positive share by batch",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 8, "y": 8, "w": 8, "h": 7 },
+      "fieldConfig": { "defaults": { "unit": "percentunit", "min": 0, "max": 1 }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "positive_share_current", "legendFormat": "positive share" }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "Fairness by sex: DPD / EOD / EOD rolling3",
+      "description": "Алерт FairnessBreach: EOD rolling3 > 0.20 (порог выше шумового пола чистых батчей ~0.11). DPD ~0.17 уже на чистом потоке — наблюдаемая метрика.",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 16, "y": 8, "w": 8, "h": 7 },
+      "fieldConfig": { "defaults": { "unit": "short", "min": 0 }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "fairness_dpd", "legendFormat": "DPD" },
+        { "refId": "B", "expr": "fairness_eod", "legendFormat": "EOD batch" },
+        { "refId": "C", "expr": "fairness_eod_rolling3", "legendFormat": "EOD rolling3" },
+        { "refId": "D", "expr": "fairness_eod_alert_threshold", "legendFormat": "alert threshold 0.20" }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "F1 (positive) by sex",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 0, "y": 15, "w": 12, "h": 8 },
+      "fieldConfig": { "defaults": { "unit": "short", "min": 0, "max": 1 }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "model_f1_by_sex", "legendFormat": "{{sex}}" }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "table",
+      "title": "Column drift by Evidently pools (1 = drift)",
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "gridPos": { "x": 12, "y": 15, "w": 12, "h": 8 },
+      "fieldConfig": { "defaults": { "unit": "short" }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "column_drift", "format": "table", "instant": true }
+      ]
+    }
+  ]
+}

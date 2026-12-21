@@ -1,0 +1,43 @@
+services:
+  exporter:
+    build:
+      context: .
+      dockerfile: exporter/Dockerfile
+    ports:
+      # контейнерный порт 8000; на хосте 8001, чтобы не конфликтовать
+      # с локальными сервисами на 8000
+      - "8001:8000"
+
+  prometheus:
+    image: prom/prometheus:v2.53.0
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus:/etc/prometheus:ro
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    ports:
+      - "9093:9093"
+    volumes:
+      - ./alertmanager:/etc/alertmanager:ro
+    command:
+      - --config.file=/etc/alertmanager/alertmanager.yml
+
+  grafana:
+    image: grafana/grafana:11.2.0
+    ports:
+      # хост 3001 (контейнерный 3000): на хосте 3000 может быть занят
+      - "3001:3000"
+    environment:
+      # Демо-доступ только для локального запуска, не для продакшена.
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      - prometheus

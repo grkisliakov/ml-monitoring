@@ -1,0 +1,7 @@
+.git
+.venv
+data
+models
+catboost_info
+__pycache__
+*.cbm
