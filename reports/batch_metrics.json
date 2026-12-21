@@ -1,0 +1,612 @@
+{
+  "threshold": 0.5,
+  "alert_f1_threshold": 0.6665021156558533,
+  "batches": [
+    {
+      "batch": 1,
+      "age_shift_years": 0,
+      "age_mean": 37.42944785276074,
+      "positive_share": 0.21063394683026584,
+      "f1_rolling3": 0.680628272251309,
+      "dataset": "batch_01",
+      "n": 489,
+      "f1_positive": 0.680628272251309,
+      "precision_positive": 0.7386363636363636,
+      "recall_positive": 0.6310679611650486,
+      "groups": {
+        "male": {
+          "n": 330,
+          "selection_rate_predicted_positive": 0.23333333333333334,
+          "tpr_among_actual_positive": 0.6222222222222222,
+          "f1_positive": 0.6706586826347305
+        },
+        "female": {
+          "n": 159,
+          "selection_rate_predicted_positive": 0.06918238993710692,
+          "tpr_among_actual_positive": 0.6923076923076923,
+          "f1_positive": 0.75
+        }
+      },
+      "demographic_parity_difference": 0.16415094339622643,
+      "equal_opportunity_difference": 0.07008547008547006
+    },
+    {
+      "batch": 2,
+      "age_shift_years": 0,
+      "age_mean": 37.29038854805726,
+      "positive_share": 0.2147239263803681,
+      "f1_rolling3": 0.6963350785340314,
+      "dataset": "batch_02",
+      "n": 489,
+      "f1_positive": 0.7120418848167539,
+      "precision_positive": 0.7906976744186046,
+      "recall_positive": 0.6476190476190476,
+      "groups": {
+        "male": {
+          "n": 311,
+          "selection_rate_predicted_positive": 0.24437299035369775,
+          "tpr_among_actual_positive": 0.6777777777777778,
+          "f1_positive": 0.7349397590361446
+        },
+        "female": {
+          "n": 178,
+          "selection_rate_predicted_positive": 0.056179775280898875,
+          "tpr_among_actual_positive": 0.4666666666666667,
+          "f1_positive": 0.56
+        }
+      },
+      "demographic_parity_difference": 0.18819321507279888,
+      "equal_opportunity_difference": 0.21111111111111114
+    },
+    {
+      "batch": 3,
+      "age_shift_years": 0,
+      "age_mean": 39.50715746421268,
+      "positive_share": 0.25766871165644173,
+      "f1_rolling3": 0.6941084431606187,
+      "dataset": "batch_03",
+      "n": 489,
+      "f1_positive": 0.6896551724137931,
+      "precision_positive": 0.7547169811320755,
+      "recall_positive": 0.6349206349206349,
+      "groups": {
+        "male": {
+          "n": 336,
+          "selection_rate_predicted_positive": 0.27976190476190477,
+          "tpr_among_actual_positive": 0.6306306306306306,
+          "f1_positive": 0.6829268292682927
+        },
+        "female": {
+          "n": 153,
+          "selection_rate_predicted_positive": 0.0784313725490196,
+          "tpr_among_actual_positive": 0.6666666666666666,
+          "f1_positive": 0.7407407407407407
+        }
+      },
+      "demographic_parity_difference": 0.20133053221288516,
+      "equal_opportunity_difference": 0.036036036036036
+    },
+    {
+      "batch": 4,
+      "age_shift_years": 0,
+      "age_mean": 38.75051124744376,
+      "positive_share": 0.2740286298568507,
+      "f1_rolling3": 0.700850586028416,
+      "dataset": "batch_04",
+      "n": 489,
+      "f1_positive": 0.7008547008547008,
+      "precision_positive": 0.82,
+      "recall_positive": 0.6119402985074627,
+      "groups": {
+        "male": {
+          "n": 338,
+          "selection_rate_predicted_positive": 0.2692307692307692,
+          "tpr_among_actual_positive": 0.6239316239316239,
+          "f1_positive": 0.7019230769230769
+        },
+        "female": {
+          "n": 151,
+          "selection_rate_predicted_positive": 0.059602649006622516,
+          "tpr_among_actual_positive": 0.5294117647058824,
+          "f1_positive": 0.6923076923076923
+        }
+      },
+      "demographic_parity_difference": 0.2096281202241467,
+      "equal_opportunity_difference": 0.09451985922574158
+    },
+    {
+      "batch": 5,
+      "age_shift_years": 0,
+      "age_mean": 39.79345603271984,
+      "positive_share": 0.26993865030674846,
+      "f1_rolling3": 0.6981241780708999,
+      "dataset": "batch_05",
+      "n": 489,
+      "f1_positive": 0.703862660944206,
+      "precision_positive": 0.8118811881188119,
+      "recall_positive": 0.6212121212121212,
+      "groups": {
+        "male": {
+          "n": 333,
+          "selection_rate_predicted_positive": 0.24924924924924924,
+          "tpr_among_actual_positive": 0.6571428571428571,
+          "f1_positive": 0.7340425531914894
+        },
+        "female": {
+          "n": 156,
+          "selection_rate_predicted_positive": 0.11538461538461539,
+          "tpr_among_actual_positive": 0.48148148148148145,
+          "f1_positive": 0.5777777777777777
+        }
+      },
+      "demographic_parity_difference": 0.13386463386463385,
+      "equal_opportunity_difference": 0.17566137566137568
+    },
+    {
+      "batch": 6,
+      "age_shift_years": 0,
+      "age_mean": 37.67484662576687,
+      "positive_share": 0.21063394683026584,
+      "f1_rolling3": 0.7019160965446528,
+      "dataset": "batch_06",
+      "n": 489,
+      "f1_positive": 0.7010309278350515,
+      "precision_positive": 0.7472527472527473,
+      "recall_positive": 0.6601941747572816,
+      "groups": {
+        "male": {
+          "n": 329,
+          "selection_rate_predicted_positive": 0.24316109422492402,
+          "tpr_among_actual_positive": 0.6705882352941176,
+          "f1_positive": 0.6909090909090909
+        },
+        "female": {
+          "n": 160,
+          "selection_rate_predicted_positive": 0.06875,
+          "tpr_among_actual_positive": 0.6111111111111112,
+          "f1_positive": 0.7586206896551724
+        }
+      },
+      "demographic_parity_difference": 0.174411094224924,
+      "equal_opportunity_difference": 0.059477124183006436
+    },
+    {
+      "batch": 7,
+      "age_shift_years": 0,
+      "age_mean": 39.353783231083845,
+      "positive_share": 0.2249488752556237,
+      "f1_rolling3": 0.6809962756248318,
+      "dataset": "batch_07",
+      "n": 489,
+      "f1_positive": 0.638095238095238,
+      "precision_positive": 0.67,
+      "recall_positive": 0.6090909090909091,
+      "groups": {
+        "male": {
+          "n": 333,
+          "selection_rate_predicted_positive": 0.24924924924924924,
+          "tpr_among_actual_positive": 0.6236559139784946,
+          "f1_positive": 0.6590909090909091
+        },
+        "female": {
+          "n": 156,
+          "selection_rate_predicted_positive": 0.10897435897435898,
+          "tpr_among_actual_positive": 0.5294117647058824,
+          "f1_positive": 0.5294117647058824
+        }
+      },
+      "demographic_parity_difference": 0.14027489027489026,
+      "equal_opportunity_difference": 0.09424414927261227
+    },
+    {
+      "batch": 8,
+      "age_shift_years": 0,
+      "age_mean": 37.70143149284254,
+      "positive_share": 0.2147239263803681,
+      "f1_rolling3": 0.6776679056502326,
+      "dataset": "batch_08",
+      "n": 489,
+      "f1_positive": 0.6938775510204082,
+      "precision_positive": 0.7472527472527473,
+      "recall_positive": 0.6476190476190476,
+      "groups": {
+        "male": {
+          "n": 324,
+          "selection_rate_predicted_positive": 0.24691358024691357,
+          "tpr_among_actual_positive": 0.6590909090909091,
+          "f1_positive": 0.6904761904761905
+        },
+        "female": {
+          "n": 165,
+          "selection_rate_predicted_positive": 0.06666666666666667,
+          "tpr_among_actual_positive": 0.5882352941176471,
+          "f1_positive": 0.7142857142857143
+        }
+      },
+      "demographic_parity_difference": 0.18024691358024691,
+      "equal_opportunity_difference": 0.07085561497326198
+    },
+    {
+      "batch": 9,
+      "age_shift_years": 0,
+      "age_mean": 37.68302658486708,
+      "positive_share": 0.24130879345603273,
+      "f1_rolling3": 0.6920529452090913,
+      "dataset": "batch_09",
+      "n": 489,
+      "f1_positive": 0.7441860465116279,
+      "precision_positive": 0.8247422680412371,
+      "recall_positive": 0.6779661016949152,
+      "groups": {
+        "male": {
+          "n": 321,
+          "selection_rate_predicted_positive": 0.2616822429906542,
+          "tpr_among_actual_positive": 0.69,
+          "f1_positive": 0.75
+        },
+        "female": {
+          "n": 168,
+          "selection_rate_predicted_positive": 0.07738095238095238,
+          "tpr_among_actual_positive": 0.6111111111111112,
+          "f1_positive": 0.7096774193548387
+        }
+      },
+      "demographic_parity_difference": 0.1843012906097018,
+      "equal_opportunity_difference": 0.07888888888888879
+    },
+    {
+      "batch": 10,
+      "age_shift_years": 0,
+      "age_mean": 37.99180327868852,
+      "positive_share": 0.2581967213114754,
+      "f1_rolling3": 0.7223451867162861,
+      "dataset": "batch_10",
+      "n": 488,
+      "f1_positive": 0.7289719626168224,
+      "precision_positive": 0.8863636363636364,
+      "recall_positive": 0.6190476190476191,
+      "groups": {
+        "male": {
+          "n": 324,
+          "selection_rate_predicted_positive": 0.24382716049382716,
+          "tpr_among_actual_positive": 0.6666666666666666,
+          "f1_positive": 0.7608695652173914
+        },
+        "female": {
+          "n": 164,
+          "selection_rate_predicted_positive": 0.054878048780487805,
+          "tpr_among_actual_positive": 0.38095238095238093,
+          "f1_positive": 0.5333333333333333
+        }
+      },
+      "demographic_parity_difference": 0.18894911171333936,
+      "equal_opportunity_difference": 0.2857142857142857
+    },
+    {
+      "batch": 11,
+      "age_shift_years": 1,
+      "age_mean": 39.52663934426229,
+      "positive_share": 0.26434426229508196,
+      "f1_rolling3": 0.6982598769166906,
+      "dataset": "batch_11",
+      "n": 488,
+      "f1_positive": 0.6216216216216216,
+      "precision_positive": 0.7419354838709677,
+      "recall_positive": 0.5348837209302325,
+      "groups": {
+        "male": {
+          "n": 316,
+          "selection_rate_predicted_positive": 0.2563291139240506,
+          "tpr_among_actual_positive": 0.5619047619047619,
+          "f1_positive": 0.6344086021505376
+        },
+        "female": {
+          "n": 172,
+          "selection_rate_predicted_positive": 0.06976744186046512,
+          "tpr_among_actual_positive": 0.4166666666666667,
+          "f1_positive": 0.5555555555555556
+        }
+      },
+      "demographic_parity_difference": 0.18656167206358548,
+      "equal_opportunity_difference": 0.14523809523809522
+    },
+    {
+      "batch": 12,
+      "age_shift_years": 1,
+      "age_mean": 39.81147540983606,
+      "positive_share": 0.33811475409836067,
+      "f1_rolling3": 0.6886406837972429,
+      "dataset": "batch_12",
+      "n": 488,
+      "f1_positive": 0.7153284671532847,
+      "precision_positive": 0.8990825688073395,
+      "recall_positive": 0.593939393939394,
+      "groups": {
+        "male": {
+          "n": 327,
+          "selection_rate_predicted_positive": 0.29357798165137616,
+          "tpr_among_actual_positive": 0.6343283582089553,
+          "f1_positive": 0.7391304347826086
+        },
+        "female": {
+          "n": 161,
+          "selection_rate_predicted_positive": 0.08074534161490683,
+          "tpr_among_actual_positive": 0.41935483870967744,
+          "f1_positive": 0.5909090909090909
+        }
+      },
+      "demographic_parity_difference": 0.21283264003646934,
+      "equal_opportunity_difference": 0.21497351949927784
+    },
+    {
+      "batch": 13,
+      "age_shift_years": 2,
+      "age_mean": 40.90573770491803,
+      "positive_share": 0.3360655737704918,
+      "f1_rolling3": 0.656042931999747,
+      "dataset": "batch_13",
+      "n": 488,
+      "f1_positive": 0.6311787072243346,
+      "precision_positive": 0.8383838383838383,
+      "recall_positive": 0.5060975609756098,
+      "groups": {
+        "male": {
+          "n": 318,
+          "selection_rate_predicted_positive": 0.2578616352201258,
+          "tpr_among_actual_positive": 0.5702479338842975,
+          "f1_positive": 0.6798029556650246
+        },
+        "female": {
+          "n": 170,
+          "selection_rate_predicted_positive": 0.1,
+          "tpr_among_actual_positive": 0.32558139534883723,
+          "f1_positive": 0.4666666666666667
+        }
+      },
+      "demographic_parity_difference": 0.15786163522012578,
+      "equal_opportunity_difference": 0.24466653853546028
+    },
+    {
+      "batch": 14,
+      "age_shift_years": 2,
+      "age_mean": 41.69672131147541,
+      "positive_share": 0.3483606557377049,
+      "f1_rolling3": 0.6598668998524918,
+      "dataset": "batch_14",
+      "n": 488,
+      "f1_positive": 0.6330935251798561,
+      "precision_positive": 0.8148148148148148,
+      "recall_positive": 0.5176470588235295,
+      "groups": {
+        "male": {
+          "n": 333,
+          "selection_rate_predicted_positive": 0.27927927927927926,
+          "tpr_among_actual_positive": 0.5692307692307692,
+          "f1_positive": 0.6636771300448431
+        },
+        "female": {
+          "n": 155,
+          "selection_rate_predicted_positive": 0.0967741935483871,
+          "tpr_among_actual_positive": 0.35,
+          "f1_positive": 0.509090909090909
+        }
+      },
+      "demographic_parity_difference": 0.18250508573089216,
+      "equal_opportunity_difference": 0.21923076923076923
+    },
+    {
+      "batch": 15,
+      "age_shift_years": 3,
+      "age_mean": 40.89959016393443,
+      "positive_share": 0.36475409836065575,
+      "f1_rolling3": 0.6195592756032616,
+      "dataset": "batch_15",
+      "n": 488,
+      "f1_positive": 0.5944055944055944,
+      "precision_positive": 0.7870370370370371,
+      "recall_positive": 0.47752808988764045,
+      "groups": {
+        "male": {
+          "n": 331,
+          "selection_rate_predicted_positive": 0.283987915407855,
+          "tpr_among_actual_positive": 0.5214285714285715,
+          "f1_positive": 0.6239316239316239
+        },
+        "female": {
+          "n": 157,
+          "selection_rate_predicted_positive": 0.08917197452229299,
+          "tpr_among_actual_positive": 0.3157894736842105,
+          "f1_positive": 0.46153846153846156
+        }
+      },
+      "demographic_parity_difference": 0.19481594088556203,
+      "equal_opportunity_difference": 0.20563909774436095
+    },
+    {
+      "batch": 16,
+      "age_shift_years": 3,
+      "age_mean": 40.454918032786885,
+      "positive_share": 0.3729508196721312,
+      "f1_rolling3": 0.5947585587873357,
+      "dataset": "batch_16",
+      "n": 488,
+      "f1_positive": 0.5567765567765568,
+      "precision_positive": 0.8351648351648352,
+      "recall_positive": 0.4175824175824176,
+      "groups": {
+        "male": {
+          "n": 329,
+          "selection_rate_predicted_positive": 0.23708206686930092,
+          "tpr_among_actual_positive": 0.4748201438848921,
+          "f1_positive": 0.6082949308755761
+        },
+        "female": {
+          "n": 159,
+          "selection_rate_predicted_positive": 0.08176100628930817,
+          "tpr_among_actual_positive": 0.23255813953488372,
+          "f1_positive": 0.35714285714285715
+        }
+      },
+      "demographic_parity_difference": 0.15532106057999273,
+      "equal_opportunity_difference": 0.24226200435000836
+    },
+    {
+      "batch": 17,
+      "age_shift_years": 4,
+      "age_mean": 43.04303278688525,
+      "positive_share": 0.4180327868852459,
+      "f1_rolling3": 0.5911347911347912,
+      "dataset": "batch_17",
+      "n": 488,
+      "f1_positive": 0.6222222222222222,
+      "precision_positive": 0.8828828828828829,
+      "recall_positive": 0.4803921568627451,
+      "groups": {
+        "male": {
+          "n": 325,
+          "selection_rate_predicted_positive": 0.3076923076923077,
+          "tpr_among_actual_positive": 0.577922077922078,
+          "f1_positive": 0.7007874015748031
+        },
+        "female": {
+          "n": 163,
+          "selection_rate_predicted_positive": 0.06748466257668712,
+          "tpr_among_actual_positive": 0.18,
+          "f1_positive": 0.29508196721311475
+        }
+      },
+      "demographic_parity_difference": 0.2402076451156206,
+      "equal_opportunity_difference": 0.39792207792207795
+    },
+    {
+      "batch": 18,
+      "age_shift_years": 4,
+      "age_mean": 42.19672131147541,
+      "positive_share": 0.3975409836065574,
+      "f1_rolling3": 0.5602636312313732,
+      "dataset": "batch_18",
+      "n": 488,
+      "f1_positive": 0.5017921146953405,
+      "precision_positive": 0.8235294117647058,
+      "recall_positive": 0.36082474226804123,
+      "groups": {
+        "male": {
+          "n": 311,
+          "selection_rate_predicted_positive": 0.22508038585209003,
+          "tpr_among_actual_positive": 0.4393939393939394,
+          "f1_positive": 0.5742574257425742
+        },
+        "female": {
+          "n": 177,
+          "selection_rate_predicted_positive": 0.0847457627118644,
+          "tpr_among_actual_positive": 0.1935483870967742,
+          "f1_positive": 0.3116883116883117
+        }
+      },
+      "demographic_parity_difference": 0.14033462314022563,
+      "equal_opportunity_difference": 0.2458455522971652
+    },
+    {
+      "batch": 19,
+      "age_shift_years": 5,
+      "age_mean": 43.85040983606557,
+      "positive_share": 0.4651639344262295,
+      "f1_rolling3": 0.5528496238173658,
+      "dataset": "batch_19",
+      "n": 488,
+      "f1_positive": 0.5345345345345346,
+      "precision_positive": 0.839622641509434,
+      "recall_positive": 0.3920704845814978,
+      "groups": {
+        "male": {
+          "n": 317,
+          "selection_rate_predicted_positive": 0.29652996845425866,
+          "tpr_among_actual_positive": 0.4647058823529412,
+          "f1_positive": 0.5984848484848485
+        },
+        "female": {
+          "n": 171,
+          "selection_rate_predicted_positive": 0.07017543859649122,
+          "tpr_among_actual_positive": 0.17543859649122806,
+          "f1_positive": 0.2898550724637681
+        }
+      },
+      "demographic_parity_difference": 0.22635452985776744,
+      "equal_opportunity_difference": 0.28926728586171313
+    },
+    {
+      "batch": 20,
+      "age_shift_years": 5,
+      "age_mean": 43.02459016393443,
+      "positive_share": 0.4713114754098361,
+      "f1_rolling3": 0.5263365253530478,
+      "dataset": "batch_20",
+      "n": 488,
+      "f1_positive": 0.5426829268292683,
+      "precision_positive": 0.9081632653061225,
+      "recall_positive": 0.3869565217391304,
+      "groups": {
+        "male": {
+          "n": 324,
+          "selection_rate_predicted_positive": 0.25,
+          "tpr_among_actual_positive": 0.45121951219512196,
+          "f1_positive": 0.6040816326530613
+        },
+        "female": {
+          "n": 164,
+          "selection_rate_predicted_positive": 0.10365853658536585,
+          "tpr_among_actual_positive": 0.22727272727272727,
+          "f1_positive": 0.3614457831325301
+        }
+      },
+      "demographic_parity_difference": 0.14634146341463417,
+      "equal_opportunity_difference": 0.2239467849223947
+    }
+  ],
+  "clean_pool": {
+    "dataset": "clean_pool_batches_1_9",
+    "n": 4401,
+    "f1_positive": 0.6962025316455697,
+    "precision_positive": 0.7674418604651163,
+    "recall_positive": 0.637065637065637,
+    "groups": {
+      "male": {
+        "n": 2955,
+        "selection_rate_predicted_positive": 0.2531302876480541,
+        "tpr_among_actual_positive": 0.6496018202502845,
+        "f1_positive": 0.7019053472649047
+      },
+      "female": {
+        "n": 1446,
+        "selection_rate_predicted_positive": 0.07745504840940526,
+        "tpr_among_actual_positive": 0.5668789808917197,
+        "f1_positive": 0.6617100371747212
+      }
+    },
+    "demographic_parity_difference": 0.17567523923864886,
+    "equal_opportunity_difference": 0.08272283935856473
+  },
+  "drift_pool": {
+    "dataset": "drift_pool_batches_18_20",
+    "n": 1464,
+    "f1_positive": 0.5276595744680851,
+    "precision_positive": 0.8581314878892734,
+    "recall_positive": 0.38095238095238093,
+    "groups": {
+      "male": {
+        "n": 952,
+        "selection_rate_predicted_positive": 0.25735294117647056,
+        "tpr_among_actual_positive": 0.45278969957081544,
+        "f1_positive": 0.5935302390998594
+      },
+      "female": {
+        "n": 512,
+        "selection_rate_predicted_positive": 0.0859375,
+        "tpr_among_actual_positive": 0.2,
+        "f1_positive": 0.3231441048034934
+      }
+    },
+    "demographic_parity_difference": 0.17141544117647056,
+    "equal_opportunity_difference": 0.25278969957081543
+  }
+}
