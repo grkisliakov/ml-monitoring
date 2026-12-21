@@ -1,0 +1,142 @@
+{
+  "evidently_version": "0.7.23",
+  "n_reference": 4401,
+  "n_current": 1464,
+  "reference_batches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "drift_batches": [
+    18,
+    19,
+    20
+  ],
+  "drift_share_threshold": 0.5,
+  "n_columns_checked": 14,
+  "n_drifted_columns": 2,
+  "drift_share": 0.14285714285714285,
+  "dataset_drift": false,
+  "drifted_columns": [
+    {
+      "column": "age",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.34912013663147295,
+      "threshold": 0.1,
+      "drift_detected": true
+    },
+    {
+      "column": "target_high_income",
+      "method": "Jensen-Shannon distance",
+      "score": 0.15714107658273527,
+      "threshold": 0.1,
+      "drift_detected": true
+    }
+  ],
+  "all_columns": [
+    {
+      "column": "age",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.34912013663147295,
+      "threshold": 0.1,
+      "drift_detected": true
+    },
+    {
+      "column": "education-num",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.0593668480712974,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "capital-gain",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.01452614754413487,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "capital-loss",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.007422443281909402,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "hours-per-week",
+      "method": "Wasserstein distance (normed)",
+      "score": 0.04101387537036038,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "workclass",
+      "method": "Jensen-Shannon distance",
+      "score": 0.027435475128441626,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "education",
+      "method": "Jensen-Shannon distance",
+      "score": 0.04035735175293762,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "marital-status",
+      "method": "Jensen-Shannon distance",
+      "score": 0.0224525847335109,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "occupation",
+      "method": "Jensen-Shannon distance",
+      "score": 0.03137713451902928,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "relationship",
+      "method": "Jensen-Shannon distance",
+      "score": 0.019707566741386493,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "race",
+      "method": "Jensen-Shannon distance",
+      "score": 0.020823588078014512,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "sex",
+      "method": "Jensen-Shannon distance",
+      "score": 0.015807235169348226,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "native-country",
+      "method": "Jensen-Shannon distance",
+      "score": 0.07606621437745117,
+      "threshold": 0.1,
+      "drift_detected": false
+    },
+    {
+      "column": "target_high_income",
+      "method": "Jensen-Shannon distance",
+      "score": 0.15714107658273527,
+      "threshold": 0.1,
+      "drift_detected": true
+    }
+  ]
+}
