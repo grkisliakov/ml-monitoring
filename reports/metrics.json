@@ -1,0 +1,20 @@
+{
+  "model": "CatBoost",
+  "params": {
+    "iterations": 800,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "seed": 42
+  },
+  "positive_class": ">50K",
+  "threshold": 0.5,
+  "n_train": 39073,
+  "n_production_pool": 9769,
+  "positive_share_pool": 0.23932848807452145,
+  "f1_positive_pool": 0.7165021156558533,
+  "precision_positive_pool": 0.7954070981210856,
+  "recall_positive_pool": 0.6518391787852865,
+  "roc_auc_pool": 0.9302731983406162,
+  "alert_f1_threshold": 0.6665021156558533,
+  "train_seconds": 20.9
+}
